@@ -5,7 +5,7 @@
 ## What I'm working on
 
 - 🏛 **[Design Systems Warsaw](https://designsystemswarsaw.com)** — meetup for senior DS practitioners in Poland. First event: June 2026.
-- 📚 **Mini-course "Tokens DS + AI + MCP"** — production pipeline from Figma through Claude Code to an automated GitHub PR. Launching June 2026.
+- 📚 **[Design System Thinking](https://designsystemthinking.pl)** — my course *„Design System inaczej"*. A shift in how you see your design system, not another component-library tutorial. Launching June 2026.
 - 🎨 **[KnowForm](https://knowform.pl)** — AI Visibility auditing for brands. 13 LLMs, 14 metrics, 128 prompts.
 - 🎯 **[FacePause](https://facepause.app)** — Mac utility that sees screen fatigue before you do. Privacy-first, runs locally.
 
